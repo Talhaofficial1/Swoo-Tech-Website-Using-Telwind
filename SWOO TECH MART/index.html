@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <div class="bg-white border-b text-xs py-2 px-4 hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center text-gray-600">
+            <div>Hotline 24/7: <span class="font-bold text-black">(025) 3886 25 16</span></div>
+            <div class="flex gap-6">
+                <a href="#">Sell on Swoo</a>
+                <a href="#">Order Tracking</a>
+                <div class="flex gap-4">
+                    <span>USD <i class="fa-solid fa-chevron-down text-[10px]"></i></span>
+                    <span><span class="mr-1">🇺🇸</span> Eng <i class="fa-solid fa-chevron-down text-[10px]"></i></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header class="bg-white py-5 px-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-green-500 p-2 rounded-full">
+                    <div class="w-6 h-6 border-b-2 border-white rounded-full"></div>
+                </div>
+                <div class="leading-none">
+                    <span class="text-xl font-black tracking-tight">SWOO</span><br>
+                    <span class="text-xs text-gray-500 font-bold uppercase tracking-widest">Tech Mart</span>
+                </div>
+            </div>
+
+            <nav class="hidden lg:flex gap-8 font-bold text-sm uppercase">
+                <a href="#" class="text-green-600">Homes <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+                <a href="#">Pages <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+                <a href="#">Products <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-6">
+                <div class="hidden sm:flex flex-col text-right">
+                    <span class="text-[10px] text-gray-400 font-bold uppercase">Welcome</span>
+                    <span class="text-sm font-bold">LOG IN / REGISTER</span>
+                </div>
+                <div class="flex gap-4 items-center">
+                    <div class="relative cursor-pointer">
+                        <i class="fa-regular fa-heart text-xl"></i>
+                    </div>
+                    <div class="relative cursor-pointer flex items-center gap-3">
+                        <div class="relative">
+                            <i class="fa-solid fa-cart-shopping text-xl"></i>
+                            <span class="absolute -top-2 -right-2 bg-green-500 text-white text-[10px] px-1.5 rounded-full border-2 border-white">5</span>
+                        </div>
+                        <div class="hidden sm:block">
+                            <p class="text-[10px] text-gray-400 font-bold">CART</p>
+                            <p class="text-sm font-bold">$1,689.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="bg-[#1ABA1A] px-4 py-3">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-24 items-center">
+            <div class="flex w-full lg:w-2/3 bg-white rounded-full overflow-hidden h-11">
+                <div class="bg-gray-50 px-4 flex items-center border-r text-sm font-semibold cursor-pointer">
+                    All Categories <i class="fa-solid fa-chevron-down ml-3 text-[10px] text-gray-400"></i>
+                </div>
+                <input type="text" placeholder="Search anything..." class="flex-grow px-4 outline-none text-sm ">
+                <button class="px-6 hover:text-green-600 transition-colors"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="flex-grow flex justify-between text-white text-[10px] md:text-xs font-bold uppercase w-full">
+                <div class="flex items-center gap-2">FREE SHIPPING OVER $199</div>
+                <div class="flex items-center gap-2">30 DAYS MONEY BACK</div>
+                <div class="flex items-center gap-2">100% SECURE PAYMENT</div>
+            </div>
+        </div>
+    </div>
+
+    <main class="max-w-7xl mx-auto p-4 lg:p-6 grid grid-cols-1 md:grid-cols-12 gap-6">
+        
+        <aside class="hidden md:block md:col-span-3 bg-white p-6 rounded-xl shadow-sm h-[568px]">
+            <h3 class="text-red-500 font-bold text-sm mb-4">SALE 40% OFF</h3>
+            <ul class="space-y-5 text-sm font-medium text-gray-600">
+                <li class="hover:text-green-600 cursor-pointer">Laptops</li>
+                <li class="hover:text-green-600 cursor-pointer">PC & Computers</li>
+                <li class="hover:text-green-600 cursor-pointer">Cell Phones</li>
+                <li class="hover:text-green-600 cursor-pointer">Tablets</li>
+                <li class="hover:text-green-600 cursor-pointer">Gaming & VR</li>
+                <li class="hover:text-green-600 cursor-pointer">Networking</li>
+                <li class="hover:text-green-600 cursor-pointer">Cameras</li>
+                <li class="hover:text-green-600 cursor-pointer">Sounds</li>
+                <li class="hover:text-green-600 cursor-pointer">Office</li>
+                <li class="hover:text-green-600 cursor-pointer">Storage, USB</li>
+                <li class="hover:text-green-600 cursor-pointer">Accessories</li>
+                <li class="hover:text-green-600 cursor-pointer">Clearance</li>
+            </ul>
+        </aside>
+
+        <div class="md:col-span-9 grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <div class="lg:col-span-2 bg-[#D1D5DB] rounded-3xl p-10 relative overflow-hidden h-[350px] flex flex-col justify-center">
+                <div class="relative z-10 max-w-[250px]">
+                    <h2 class="text-4xl font-bold text-white leading-tight">Noise Cancelling <span class="block text-gray-100 opacity-80">Headphone</span></h2>
+                    <p class="text-xs text-white/80 mt-4 mb-8">Bose Over-Ear Headphone, WiFi, Voice Assistant, Low Latency Game Mode</p>
+                    <button class="bg-white text-black px-6 py-3 rounded-lg font-bold text-xs uppercase shadow-lg">Buy Now</button>
+                </div>
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800" alt="Headphone" class="absolute -right-20 top-0 h-full w-full object-contain mix-blend-multiply opacity-80">
+                <div class="absolute bottom-6 right-10 bg-white/20 px-3 py-1 rounded-full text-white text-xs backdrop-blur-md">2 / 3</div>
+            </div>
+
+            <div class="flex flex-col gap-6">
+                <div class="bg-white rounded-3xl p-6 relative flex flex-col justify-center border border-gray-100 overflow-hidden h-[270px] w-[330px]">
+                    <div class="relative z-10">
+                        <p class="text-[12px] font-bold text-gray-400">SONA</p>
+                        <h3 class="text-[18px] font-bold leading-tight">Sport Water<br>Resistance<br>Watch</h3>
+                        <button class="mt-4 text-[11px] font-black underline uppercase">Shop Now</button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300" alt="Watch" class="absolute right-0 top-0 h-full w-1/2 object-contain">
+                </div>
+
+                <div class="bg-zinc-900 rounded-3xl p-6 relative text-white h-[270px] w-[330px] overflow-hidden">
+                    <div class="relative z-10 mt-10">
+                        <p class="text-[12px] font-bold text-gray-400">OKODO</p>
+                        <h3 class="text-[18px] font-bold leading-tight">HERO 11+<br>BLACK</h3>
+                        <p class="mt-4 text-green-400 font-bold">FROM <span class="text-2xl ml-1">$169</span></p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=300" alt="GoPro" class="absolute right-0 top-6 h-3/4 w-1/2 object-contain">
+                </div>
+            </div>
+
+            <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6 mt-[-230px]">
+                <div class="bg-white p-2 rounded-3xl flex items-center justify-between h-[210px]">
+                   <div>
+                        <h4 class="font-bold">Sono Playgo 5</h4>
+                        <p class="text-sm text-green-600 font-bold">from <span class="text-lg">$569</span></p>
+                        <button class="mt-4 text-[10px] font-black underline uppercase">Discover Now</button>
+                   </div>
+                   <img src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=200" class="w-24 h-24 object-contain" alt="Speaker">
+                </div>
+                <div class="bg-gray-200 p-6 rounded-3xl flex items-center justify-between h-[210px]">
+                    <div>
+                         <h4 class="font-bold text-gray-800">Logitek Bluetooth</h4>
+                         <p class="text-xs text-gray-500">Best for all device</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=200" class="w-24 h-24 object-contain" alt="Keyboard">
+                 </div>
+            </div>
+
+        </div>
+    </main>
+
+
+
+    <div class="max-w-7xl mx-auto space-y-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 ">
+            <div class="lg:col-span-7 bg-white p-6 rounded-xl shadow-sm">
+                <div class="flex justify-between items-center mb-6">
+                    <h2 class="font-bold text-gray-800 uppercase tracking-tight">Featured Brands</h2>
+                    <a href="#" class="text-xs text-gray-400 font-semibold hover:text-green-600">View All</a>
+                </div>
+                <div class="grid grid-cols-3 md:grid-cols-5 gap-8 items-center opacity-70">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" class="h-6 object-contain" alt="brand">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" class="h-4 object-contain" alt="brand">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Meta_Platforms_Inc._logo.svg" class="h-6 object-contain" alt="brand">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/HP_logo_2012.svg" class="h-8 object-contain" alt="brand">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/Lenovo_logo_2015.svg" class="h-4 object-contain" alt="brand">
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 bg-white p-6 rounded-xl shadow-sm">
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="font-bold text-gray-800 uppercase tracking-tight">Top Categories</h2>
+                    <div class="flex gap-2">
+                        <button class="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 hover:bg-gray-50"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                        <button class="w-8 h-8 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 hover:bg-gray-50"><i class="fa-solid fa-chevron-right text-xs"></i></button>
+                    </div>
+                </div>
+                <div class="flex justify-between text-center">
+                    <div class="space-y-2 cursor-pointer group">
+                        <div class="w-16 h-16 mx-auto bg-gray-50 rounded-full flex items-center justify-center group-hover:bg-green-50">
+                            <i class="fa-solid fa-laptop text-gray-600 group-hover:text-green-600"></i>
+                        </div>
+                        <p class="text-[11px] font-bold text-gray-600">Laptops</p>
+                    </div>
+                    <div class="space-y-2 cursor-pointer group">
+                        <div class="w-16 h-16 mx-auto bg-gray-50 rounded-full flex items-center justify-center group-hover:bg-green-50">
+                            <i class="fa-solid fa-gamepad text-gray-600 group-hover:text-green-600"></i>
+                        </div>
+                        <p class="text-[11px] font-bold text-gray-600">PC Gaming</p>
+                    </div>
+                    <div class="space-y-2 cursor-pointer group">
+                        <div class="w-16 h-16 mx-auto bg-gray-50 rounded-full flex items-center justify-center group-hover:bg-green-50">
+                            <i class="fa-solid fa-headphones text-gray-600 group-hover:text-green-600"></i>
+                        </div>
+                        <p class="text-[11px] font-bold text-gray-600">Headphones</p>
+                    </div>
+                    <div class="space-y-2 cursor-pointer group">
+                        <div class="w-16 h-16 mx-auto bg-gray-50 rounded-full flex items-center justify-center group-hover:bg-green-50">
+                            <i class="fa-solid fa-desktop text-gray-600 group-hover:text-green-600"></i>
+                        </div>
+                        <p class="text-[11px] font-bold text-gray-600">Monitors</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            
+            <div class="lg:col-span-9 bg-white rounded-xl shadow-sm overflow-hidden">
+                <div class="bg-[#1ABA1A] p-4 flex justify-between items-center text-white">
+                    <h2 class="font-bold uppercase text-sm tracking-wider">Deals of the Day</h2>
+                    <div class="flex items-center gap-4 text-xs font-bold uppercase">
+                        <a href="#" class="hover:underline">View All</a>
+                        <a href="#" class="hover:underline">View <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <div class="p-6 grid grid-cols-1 md:grid-cols-12 gap-8">
+                    <div class="md:col-span-2 space-y-4">
+                        <div class="relative border-2 border-green-500 rounded-lg p-2">
+                             <span class="absolute top-1 left-1 bg-green-500 text-white text-[9px] font-bold px-1.5 py-0.5 rounded">SAVE $199.00</span>
+                             <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=200" class="w-full" alt="thumb">
+                        </div>
+                        <div class="border border-gray-100 rounded-lg p-2 opacity-50">
+                             <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=200" class="w-full" alt="thumb">
+                        </div>
+                    </div>
+
+                    <div class="md:col-span-4 flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500" class="max-h-[350px] object-contain" alt="phone">
+                    </div>
+
+                    <div class="md:col-span-6 space-y-4">
+                        <div class="flex items-center gap-1 text-yellow-400 text-xs">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star text-gray-200"></i>
+                            <span class="text-gray-400 ml-2">(12)</span>
+                        </div>
+                        <h1 class="text-xl font-bold text-gray-800">Xioma Redmi Note 11 Pro 256GB 2023, Black Smartphone</h1>
+                        <div class="flex items-baseline gap-3">
+                            <span class="text-2xl font-black text-red-500">$569.00</span>
+                            <span class="text-gray-400 line-through text-sm font-semibold">$799.00</span>
+                        </div>
+                        <ul class="text-xs space-y-2 text-gray-500 font-medium">
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-gray-300"></div> Intel LGA 1700 Socket: Supports 13th & 12th Gen Intel Core</li>
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-gray-300"></div> DDR5 Compatible: 4*SMD DIMMs with XMP 3.0 Memory</li>
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full bg-gray-300"></div> Commanding Power Design: Twin 16+1+2 Phases Digital VRM</li>
+                        </ul>
+
+                        <div class="flex gap-3 pt-2">
+                            <span class="bg-green-100 text-green-700 text-[10px] font-bold px-3 py-1 rounded-full uppercase">Free Shipping</span>
+                            <span class="bg-red-100 text-red-700 text-[10px] font-bold px-3 py-1 rounded-full uppercase">Free Gift</span>
+                        </div>
+
+                        <div class="pt-4 border-t border-dashed">
+                            <p class="text-[10px] font-bold text-gray-400 uppercase mb-3">Hurry up! Promotion will expires in</p>
+                            <div class="flex gap-2">
+                                <div class="bg-gray-100 rounded-lg p-2 w-14 text-center">
+                                    <span class="block text-lg font-bold">-151</span><span class="text-[10px] uppercase font-bold text-gray-400">Days</span>
+                                </div>
+                                <div class="bg-gray-100 rounded-lg p-2 w-14 text-center">
+                                    <span class="block text-lg font-bold">09</span><span class="text-[10px] uppercase font-bold text-gray-400">Hrs</span>
+                                </div>
+                                <div class="bg-gray-100 rounded-lg p-2 w-14 text-center">
+                                    <span class="block text-lg font-bold">32</span><span class="text-[10px] uppercase font-bold text-gray-400">Mins</span>
+                                </div>
+                                <div class="bg-gray-100 rounded-lg p-2 w-14 text-center">
+                                    <span class="block text-lg font-bold">46</span><span class="text-[10px] uppercase font-bold text-gray-400">Secs</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4">
+                            <div class="w-full bg-gray-100 h-2 rounded-full overflow-hidden">
+                                <div class="bg-green-500 h-full w-[40%]"></div>
+                            </div>
+                            <p class="text-[11px] font-bold text-gray-500 mt-2">Sold: <span class="text-black">21/75</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-3 space-y-6">
+                <div class="bg-gray-200 rounded-2xl p-6 relative h-[210px] overflow-hidden group cursor-pointer">
+                    <div class="relative z-10">
+                        <h3 class="text-4xl font-black text-white/30 leading-none">SALE<br>OFF</h3>
+                        <span class="inline-block bg-yellow-400 text-black font-black text-xl px-2 py-1 mt-2">50%</span>
+                    </div> 
+                   <img src="data:image/jpeg;base64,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" 
+     class="absolute top-0 left-0 w-[310px] h-[230px] transform group-hover:scale-110 transition-transform" 
+     alt="controller">
+                </div>
+                <div class="bg-zinc-800 rounded-2xl p-6 relative h-[210px] overflow-hidden group cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400" class="absolute transform transition-transform group-hover:scale-110 inset-0 w-full h-full object-cover opacity-60" alt="tablet">
+                    <div class="relative z-10 text-white flex flex-col h-full justify-end">
+                        <p class="text-xs font-bold uppercase tracking-widest text-green-400">New Arrival</p>
+                        <h3 class="text-xl font-bold">iPad Pro M2</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-green-600 rounded-xl p-6 flex flex-col md:flex-row items-center justify-between gap-4 text-white">
+            <div class="flex items-center gap-3">
+                <div class="text-2xl">⭐</div>
+                <p class="text-sm font-semibold">Member get <span class="text-yellow-300 uppercase font-black">Free Shipping*</span> with no order minimum! *Restriction apply</p>
+            </div>
+            <a href="#" class="text-xs font-black border-b-2 border-white uppercase tracking-widest hover:text-yellow-300 hover:border-yellow-300 transition-colors">Try Free 30-Days Trial</a>
+        </div>
+
+    </div>
+
+
+
+
+</body>
+</html>
